@@ -1,0 +1,14 @@
+{
+  "name": "sameena70-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static full-stack software engineering portfolio",
+  "scripts": {
+    "build": "python scripts/build.py",
+    "check": "python tests/validate.py && node --check public/assets/main.js && node --check public/assets/lab.js && node --check public/assets/logic/calculator-logic.js",
+    "preview": "python -m http.server 8765 --bind 127.0.0.1 --directory dist",
+    "test:http": "python tests/http_smoke.py",
+    "test:browser": "python tests/browser.py"
+  }
+}
