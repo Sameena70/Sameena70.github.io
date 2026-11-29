@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 SITE_ORIGIN = 'https://sameena70.github.io'
-RESUME_SHA256 = 'efc14a11672274be2de1d1e8d8322f1443627c21c8868674625b094fda8fc0db'
+RESUME_SHA256 = '5d6897e78fbd102a6572803aed95ba914c51dd5dded018a8ad772c8f65cbd655'
 
 
 class PageParser(HTMLParser):
